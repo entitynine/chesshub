@@ -59,7 +59,7 @@ try {
   await prepararBanco();
   configurarTempoReal(servidorHttp);
 
-  servidorHttp.listen(PORTA, () => {
+  servidorHttp.listen(PORTA,'0.0.0.0' () => {
     console.log('==============================================');
     console.log('  ChessHub está a funcionar!');
     console.log('  Abre no navegador: http://localhost:' + PORTA);
